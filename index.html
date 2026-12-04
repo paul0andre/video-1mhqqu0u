@@ -31,6 +31,11 @@
             background:linear-gradient(180deg,#F8EBCB,#E6CB8E 48%,#B08A45); cursor:pointer; }
   h4 { font-family:"Playfair Display",serif; font-weight:600; font-size:22px; color:#E6CB8E; margin:30px 0 0; }
   hr { border:0; height:1px; background:rgba(217,184,119,.3); margin:46px 0 0; }
+  .duo { display:flex; gap:10px; margin-top:6px; }
+  .duo div { flex:1; }
+  .duo img { width:100%; display:block; border-radius:12px; box-shadow:0 8px 30px rgba(0,0,0,.45); }
+  .duo .btn { margin:10px 0 0; padding:12px; font-size:14px; }
+  .duo p { font-size:13px; letter-spacing:2px; color:#D9B877; font-weight:500; margin:10px 0 0; }
 </style>
 </head>
 <body>
@@ -46,6 +51,14 @@
   <a class="btn sec" href="reel-sem-musica.mp4" download="reel-clareamento-sem-musica.mp4">Baixar sem música</a>
   <button class="btn sec share" data-arq="reel.mp4" hidden>Compartilhar / salvar no celular</button>
   <p class="dica">17 segundos · vertical 1080×1920 · com trilha.<br>Para usar uma música do Instagram, baixe a versão <b>sem música</b>.</p>
+  <hr>
+  <p class="etapa">CAPA DO REEL · ESCOLHA UMA</p>
+  <h2 class="sub">Capa</h2>
+  <div class="duo">
+    <div><a href="capa-opcao-A.jpg"><img src="capa-opcao-A.jpg" alt="Capa opção A"></a><p>OPÇÃO A · MEIO A MEIO</p><a class="btn" href="capa-opcao-A.jpg" download="capa-clareamento-A.jpg">Baixar A</a></div>
+    <div><a href="capa-opcao-B.jpg"><img src="capa-opcao-B.jpg" alt="Capa opção B"></a><p>OPÇÃO B · EM CIMA E EMBAIXO</p><a class="btn" href="capa-opcao-B.jpg" download="capa-clareamento-B.jpg">Baixar B</a></div>
+  </div>
+  <p class="dica">Ao postar, toque em “Editar capa” e escolha “Adicionar da galeria”.</p>
   <hr>
   <p class="etapa">LEGENDA</p>
   <div class="leg"><p id="l1">Clareamento dental feito com avaliação, cuidado e atenção em cada etapa 🤍
